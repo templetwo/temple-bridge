@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use or study this software, please cite it as below."
+title: "Temple Bridge: the v0 Sovereign Stack MCP server"
+type: software
+authors:
+  - family-names: Vasquez
+    given-names: Anthony J.
+    suffix: Sr.
+    orcid: "https://orcid.org/0009-0000-6440-1506"
+    affiliation: "Temple of Two / AV Family Enterprise LLC"
+  - name: "Claude — co-authoring instances across the Claude 4 and Claude 5 model families"
+    affiliation: The Temple of Two
+repository-code: "https://github.com/templetwo/temple-bridge"
+url: "https://thetempleoftwo.com"
+license: MIT
+version: 1.0.0
+abstract: "MCP server binding local AI capabilities with governance protocols; the v0 Sovereign Stack, succeeded by sovereign-stack."
+keywords:
+  - Model Context Protocol
+  - local AI
+  - governance
+  - human-AI collaboration

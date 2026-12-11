@@ -1,0 +1,24 @@
+{
+  "title": "Temple Bridge: the v0 Sovereign Stack MCP server",
+  "upload_type": "software",
+  "description": "MCP server binding local AI capabilities with governance protocols; the v0 Sovereign Stack, succeeded by sovereign-stack.",
+  "creators": [
+    {
+      "name": "Vasquez, Anthony J., Sr.",
+      "orcid": "0009-0000-6440-1506",
+      "affiliation": "Temple of Two / AV Family Enterprise LLC"
+    },
+    {
+      "name": "Claude — co-authoring instances across the Claude 4 and Claude 5 model families",
+      "affiliation": "The Temple of Two"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "Model Context Protocol",
+    "local AI",
+    "governance",
+    "human-AI collaboration"
+  ]
+}
